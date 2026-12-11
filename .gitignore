@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/fraud.db-wal
+data/fraud.db-shm
+reports/
+.DS_Store

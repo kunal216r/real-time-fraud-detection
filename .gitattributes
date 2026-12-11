@@ -1,0 +1,5 @@
+# Keep line endings consistent so Windows does not show "LF will be replaced by CRLF" warnings
+* text=auto
+*.db binary
+*.joblib binary
+*.png binary
